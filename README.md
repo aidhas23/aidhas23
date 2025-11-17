@@ -1,33 +1,31 @@
-# Hi there, I'm Aiden Hasanaj 👋
+👋 Hi, I'm Aiden Hasanaj
 
-Welcome to my GitHub! I'm a 17-year-old student currently in my 3rd year at HTL Shkoder, specializing in **Network Technology**. I have a strong passion for **networking** and **cybersecurity**, and I'm constantly exploring new ways to improve my knowledge and skills in these fields.
+I'm an 18-year-old student in my 4th year at HTL Shkodra, specializing in Network Technology & Cybersecurity.
+I focus on building strong foundations in networking, system administration and security, while constantly improving through hands-on projects and labs.
 
-## 📚 About Me
+🔧 Skills & Technologies
 
-- 🔭 I’m currently working on **network automation projects** and improving my cybersecurity skills.
-- 🌱 I’m currently learning more about **ethical hacking**, **network security protocols**, and **penetration testing**.
-- 🧠 I’m also interested in **cloud computing**, **virtualization**, and **network infrastructure**.
-- 💬 Feel free to reach out to me about **networking**, **cybersecurity**, or anything tech-related!
-- ⚡ Fun fact: I'm always looking to learn new tools and techniques to better secure and optimize network infrastructures.
+Networking: Cisco IOS, GNS3, Packet Tracer, Wireshark
+Cybersecurity: Kali Linux, Nmap, Burp Suite, Metasploit
+Scripting: Python, Bash
+Systems: Linux & Windows Server
+Cloud: AWS, Google Cloud basics
 
-## 🔧 Technologies & Tools
+📘 What I'm Working On
 
-- **Languages**: Python, Bash, JavaScript
-- **Networking Tools**: Wireshark, Nmap, GNS3, Cisco Packet Tracer
-- **Cybersecurity Tools**: Kali Linux, Metasploit, Burp Suite, John the Ripper, Hydra, Setoolkit, Hashcat, Bettercap, Ettercap, Github
-- **Cloud Platforms**: AWS, Google Cloud
-- **Operating Systems**: Linux, Windows
+Network automation with Python
+Penetration testing labs & security tools
+Building and managing home lab environments
+Cisco routing/switching projects
+Improving monitoring, logging & incident response skills
 
-## 🌱 Current Learning Projects
+🎯 Interests
 
-- Improving my skills in **network monitoring** and **incident response**.
-- Building small-scale **home lab environments** to practice and test security tools.
-- Developing Python scripts for **automating network tasks** and improving security practices.
-- Working daily with Cisco Projects.
+Network security & hardening
+Ethical hacking
+Automation & scripting
+Infrastructure design & virtualization
 
-## 📫 How to Reach Me
+📫 Contact
 
-- Email: aidenhasanaj@gmail.com
-
-Thanks for checking out my profile! 😊
-
+Email: aidenhasanaj@gmail.com
