@@ -1,6 +1,6 @@
 👋 Hi, I'm Aiden Hasanaj
 
-I'm an 18-year-old student in my 4th year at HTL Shkodra, specializing in Network Technology & Cybersecurity.
+I'm an 19-year-old student in my 4th year at HTL Shkodra, specializing in Network Technology & Cybersecurity.
 I focus on building strong foundations in networking, system administration and security, while constantly improving through hands-on projects and labs.
 
 🔧 Skills & Technologies
